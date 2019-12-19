@@ -15,7 +15,7 @@
 ]
 ```
 
-Read explanation about `units` parameter [here](Parameter-UNITS).
+- Read explanation about `units` parameter [here](Parameter-UNITS).
 
 ## Shorthand if only PX unit
 
