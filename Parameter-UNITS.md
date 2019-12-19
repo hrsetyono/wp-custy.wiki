@@ -19,6 +19,18 @@ Available in these control types:
 'units' => blocksy_units_config(),
 ```
 
+They are:
+
+| Unit | Min | Max |
+| --- | --- | --- |
+| `px` | 0 | 40 |
+| `em` | 0 | 30 |
+| `rem` | 0 | 30 |
+| `%` | 0 | 100 |
+| `vw` | 0 | 100 |
+| `vh` | 0 | 100 |
+| `pt` | 0 | 100 |
+
 ### Set min/max when allowing all units
 
 ```php
