@@ -16,3 +16,22 @@
 ```
 
 Read explanation about `units` parameter [here](Parameter-UNITS).
+
+## Shorthand if only PX unit
+
+You can skip the `units` parameter then add `min` and `max`:
+
+```php
+'h1Size' => [
+  'label' => __( 'H1 Size' ),
+  'type' => 'ct-slider',
+  'responsive' => true,
+  'min' => 14,
+  'max' => 72,
+  'value' => [
+    'mobile' => 32,
+    'tablet' => 40,
+    'desktop' => 48,
+  ],
+]
+```
