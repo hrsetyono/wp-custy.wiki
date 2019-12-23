@@ -1,0 +1,24 @@
+```php
+'fontColor' => [
+  'label' => __( 'Font Color' ),
+  'desc' => '__( 'Body text color' )',
+  'type'  => 'ct-color-picker',
+  'skipEditPalette' => true,
+  'design' => 'inline',
+  'setting' => [ 'transport' => 'postMessage' ], // prevent auto reload
+  'value' => [
+    'default' => [ 'color' => 'var(--c4)' ],
+    'hover' => [ 'color' => 'var(--c1)' ],
+  ],
+  'pickers' => [
+    [
+      'title' => 'Initial',
+      'id' => 'default',
+    ],
+    [
+      'title' => 'Hover',
+      'id' => 'hover',
+    ],
+  ],
+],
+```
