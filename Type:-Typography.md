@@ -18,7 +18,7 @@
 
 `blocksy_typography_default_values( $values )`
 
-- It completes the default values so the code doesn't crash.
+- It completes any missing default values so the code doesn't crash.
 
 **VARIATION**
 
