@@ -5,13 +5,33 @@
   'isDefault' => true,
   'value' => blocksy_typography_default_values([
     'family' => 'Default',
-    'variation' => 'n400',   // n = normal, i = italic, 400 = font weight
+    'variation' => 'n400',
     'size' => '16px',
     'line-height' => '1.65',
     'letter-spacing' => '0',
-    'text-transform' => 'none',   // uppercase | capitalize
-    'text-decoration' => 'none',  // underline | line-through
+    'text-transform' => 'none',
+    'text-decoration' => 'none',
   ]),
   'setting' => [ 'transport' => 'postMessage' ],
 ],
 ```
+
+`blocksy_typography_default_values( $values )`
+
+- It completes the default values so the code doesn't crash.
+
+**VARIATION**
+
+- `n` = normal
+- `i` = italic
+- The number is font-weight (`400` = normal, `700` = bold)
+
+**TEXT TRANSFORM**
+
+- `uppercase`
+- `capitalize`
+
+**TEXT DECORATION**
+
+- `underline`
+- `line-through`
