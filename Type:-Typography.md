@@ -5,7 +5,7 @@
   'isDefault' => true,
   'value' => blocksy_typography_default_values([
     'family' => 'Default',
-    'variation' => 'n400',
+    'variation' => 'n4',
     'size' => '16px',
     'line-height' => '1.65',
     'letter-spacing' => '0',
@@ -24,7 +24,7 @@
 
 - `n` = normal
 - `i` = italic
-- The number is font-weight (`400` = normal, `700` = bold)
+- The number is font-weight (`4` = 400 normal, `7` = 700 bold)
 
 **TEXT TRANSFORM**
 
