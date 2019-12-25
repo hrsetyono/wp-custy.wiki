@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-slider.jpg)
+
 ```php
 'h1Size' => [
   'label' => __( 'H1 Size' ),
