@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-select.jpg)
+
 ```php
 'contentLinkType' => [
   'label' => __( 'Content Link Type' ),
@@ -14,8 +16,6 @@
   ] ),
 ],
 ```
-
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-select.jpg)
 
 ### `blocksy_ordered_keys()`
 
