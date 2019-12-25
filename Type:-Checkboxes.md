@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-checkboxes.jpg)
+
 ```php
 'font_subset' => [
   'label' => __( 'Google Fonts Subset' ),
