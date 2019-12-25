@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-color.jpg)
+
 ```php
 'fontColor' => [
   'label' => __( 'Font Color' ),
