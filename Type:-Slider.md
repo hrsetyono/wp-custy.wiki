@@ -19,7 +19,7 @@
 
 **READ MORE:**
 
-- About `units` parameter - [Click here](Parameter:-Units).
+- About `units` parameter - [Click here](https://github.com/hrsetyono/edje-blocksy/wiki/Parameter:-Units).
 
 ## Shorthand if only PX unit
 
