@@ -19,7 +19,7 @@ Available in:
 'units' => blocksy_units_config(),
 ```
 
-They are:
+The units with their default value are:
 
 | Unit | Min | Max |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ They are:
 | `vh` | 0 | 100 |
 | `pt` | 0 | 100 |
 
-### Set min/max when allowing all units
+### Allow all but override default value
 
 ```php
 'units' => blocksy_units_config( [
