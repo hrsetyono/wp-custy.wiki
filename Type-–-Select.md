@@ -17,17 +17,6 @@
 ],
 ```
 
-### `blocksy_ordered_keys()`
+**READ MORE:**
 
-Transforms the associative array into ordered arrays.
-
-You can skip using this function, but your `choices` need to be in this format:
-
-```php
-[
-  [ 'key' => 'type-1', 'value' => __( '1 - Normal' ) ],
-  [ 'key' => 'type-2', 'value' => __( '2 - Underline' ) ],
-  [ 'key' => 'type-3', 'value' => __( '3 - Underline on Hover' ) ],
-  [ 'key' => 'type-4', 'value' => __( '4 - Background on Hovver' ) ],
-]
-```
+- About `choices` parameter - [Click here](Parameter-–-Choices)
