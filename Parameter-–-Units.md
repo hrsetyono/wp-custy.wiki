@@ -1,6 +1,6 @@
 Available in these control types:
 
-- ct-slider
+- [Slider](Type-–-Slider)
 
 # Usage
 
