@@ -25,3 +25,7 @@
   'setting' => [ 'transport' => 'postMessage' ],
 ]
 ```
+
+**READ MORE:**
+
+- About `choices` parameter - [Click here](Parameter-–-Choices)
