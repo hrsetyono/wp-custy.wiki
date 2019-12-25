@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-typography.jpg)
+
 ```php
 'rootTypography' => [
   'type' => 'ct-typography',
