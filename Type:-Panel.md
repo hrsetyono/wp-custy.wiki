@@ -21,6 +21,8 @@
 
 ## Add On/Off Toggle
 
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-panel-switch.jpg)
+
 Inner Options only appear when the toggle is on
 
 ```php
