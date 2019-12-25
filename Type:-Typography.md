@@ -18,22 +18,22 @@
 ],
 ```
 
-`blocksy_typography_default_values( $values )`
+### `blocksy_typography_default_values( $values )`
 
 - It completes any missing default values so the code doesn't crash.
 
-**VARIATION**
+### Variation
 
 - `n` = normal
 - `i` = italic
 - The number is font-weight (`4` = 400 normal, `7` = 700 bold)
 
-**TEXT TRANSFORM**
+### Text Transform
 
 - `uppercase`
 - `capitalize`
 
-**TEXT DECORATION**
+### Text Decoration
 
 - `underline`
 - `line-through`
