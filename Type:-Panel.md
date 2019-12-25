@@ -1,3 +1,5 @@
+![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-panel.jpg)
+
 ```php
 'my_panel' => [
   'label' => __( 'My Panel' ),
