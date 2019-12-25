@@ -15,6 +15,8 @@
 ],
 ```
 
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-select.jpg)
+
 ### `blocksy_ordered_keys()`
 
 Transforms the associative array into ordered arrays.
