@@ -1,4 +1,4 @@
-Available in these control types:
+Available in:
 
 - [Slider](Type-–-Slider)
 
