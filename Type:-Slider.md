@@ -19,7 +19,7 @@
 
 **READ MORE:**
 
-- About `units` parameter - [Click here](Parameter-UNITS).
+- About `units` parameter - [Click here](Parameter:-Units).
 
 ## Shorthand if only PX unit
 
