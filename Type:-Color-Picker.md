@@ -7,8 +7,8 @@
   'design' => 'inline',
   'setting' => [ 'transport' => 'postMessage' ], // prevent auto reload
   'value' => [
-    'default' => [ 'color' => 'var(--c4)' ],
-    'hover' => [ 'color' => 'var(--c1)' ],
+    'default' => [ 'color' => 'var(--c4)' ],  // palette no.4
+    'hover' => [ 'color' => 'var(--c1)' ],    // palette no.1
   ],
   'pickers' => [
     [
