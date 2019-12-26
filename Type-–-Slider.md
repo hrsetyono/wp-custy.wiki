@@ -20,23 +20,3 @@
 **READ MORE:**
 
 - About `units` parameter - [Click here](Parameter-–-Units).
-
-## Shorthand if only PX unit
-
-You can skip the `units` parameter then add `min`, `max`, and `defaultUnit`:
-
-```php
-'h1Size' => [
-  'label' => __( 'H1 Size' ),
-  'type' => 'ct-slider',
-  'responsive' => true,
-  'defaultUnit' => 'px',
-  'min' => 14,
-  'max' => 72,
-  'value' => [
-    'mobile' => 32,
-    'tablet' => 40,
-    'desktop' => 48,
-  ],
-]
-```
