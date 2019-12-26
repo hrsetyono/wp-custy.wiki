@@ -23,7 +23,7 @@
 
 ## Shorthand if only PX unit
 
-You can skip the `units` parameter then add `min` and `max`:
+You can skip the `units` parameter then add `min`, `max`, and `defaultUnit`:
 
 ```php
 'h1Size' => [
