@@ -30,6 +30,7 @@ You can skip the `units` parameter then add `min` and `max`:
   'label' => __( 'H1 Size' ),
   'type' => 'ct-slider',
   'responsive' => true,
+  'defaultUnit' => 'px',
   'min' => 14,
   'max' => 72,
   'value' => [
