@@ -1,4 +1,4 @@
-# 1. Divider
+## 1. Divider
 
 ```php
 blocksy_rand_md5() => [
@@ -6,7 +6,7 @@ blocksy_rand_md5() => [
 ],
 ```
 
-# 2. Title
+## 2. Title
 
 ```php
 blocksy_rand_md5() => [
@@ -15,7 +15,7 @@ blocksy_rand_md5() => [
 ],
 ```
 
-# 3. Condition
+## 3. Condition
 
 The `options` will only appear if the `condition` is fulfilled.
 
