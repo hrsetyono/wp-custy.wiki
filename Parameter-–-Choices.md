@@ -2,7 +2,7 @@ Available to use in:
 
 - [Select](Type-–-Select)
 - [Checkboxes](Type-–-Checkboxes)
-- [Visibility](Type----Visibility)
+- [Visibility](Type-–-Visibility)
 
 # Usage
 
