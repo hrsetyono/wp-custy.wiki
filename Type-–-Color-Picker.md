@@ -24,3 +24,25 @@
   ],
 ],
 ```
+
+## Conditional Color
+
+You can set some of the colors to only appear during certain condition:
+
+```php
+'pickers' => [
+  [
+    'title' => __( 'Initial' ),
+    'id' => 'default',
+  ],
+  [
+    'title' => __( 'Hover' ),
+    'id' => 'hover',
+  ],
+  [
+    'title' => __( 'Text Alt' ),
+    'id' => 'text',
+    'condition' => [ 'content_link_type' => 'type-4|type-5' ]
+  ],
+],
+```
