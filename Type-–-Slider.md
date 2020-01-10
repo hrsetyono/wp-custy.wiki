@@ -11,6 +11,17 @@
   ]
 ]
 ```
+## `units` (Required)
+
+Available units:
+
+- `px`
+- `em`
+- `rem`
+- `%`
+- `vw`
+- `vh`
+- `pt`
 
 ## Value Format
 
@@ -31,15 +42,3 @@ If responsive, tablet and mobile will use the same value
   'mobile' => '32px',
 ],
 ```
-
-## Units
-
-Available units:
-
-- `px`
-- `em`
-- `rem`
-- `%`
-- `vw`
-- `vh`
-- `pt`
