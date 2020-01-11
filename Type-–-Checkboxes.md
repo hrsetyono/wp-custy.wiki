@@ -1,4 +1,4 @@
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-checkboxes.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-checkbox.jpg)
 
 ```php
 'font_subset' => [
