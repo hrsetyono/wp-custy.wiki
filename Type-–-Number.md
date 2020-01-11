@@ -1,17 +1,21 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-number.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-number.jpg)
 
 ```php
 'cards_per_row' => [
   'label' => __( 'Cards Per Row' ),
   'type' => 'ct-number',
-  'value' => 3,
   'min' => 2,
-  'max' => 4,
-  'design' => 'inline',
-  'setting' => [ 'transport' => 'postMessage' ],
+  'max' => 5,
 ],
 ```
 
-**NOTE**
+**IMPORTANT**
 
-- If you need number with unit, use [Slider](Type-–-Slider) instead.
+- This returns a number without unit.
+- If you need number with a unit, use [Slider](Type-–-Slider) instead.
+
+## Value Format
+
+```php
+cards_per_row => 3
+```
