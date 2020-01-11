@@ -1,4 +1,4 @@
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-color.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-color-picker.jpg)
 
 ```php
 'buttonTextColor' => [
@@ -11,6 +11,8 @@
 ],
 ```
 
+- The color selection at the top of the popup is Color Palettes. They can be customized in [Core Settings](https://github.com/hrsetyono/edje-blocksy/wiki/Built-in-Settings#core-settings)
+
 ## Value Format
 
 ```php
@@ -20,10 +22,12 @@
 ],
 ```
 
-The key "default" and "hover" must be the same as defined in `pickers`.
-
-## Edit Color Palette
-
-You can change the color selection at the top of popup by going to "Core Settings" section.
-
-[Read More](Built-in-Settings)
+- The key "default" and "hover" must be the same as defined in `pickers`.
+- `var(--main)` is the value from color palette. From left-to-right in order are:
+    - `var(--main)`
+    - `var(--mainDark)`
+    - `var(--mainLight)`
+    - `var(--sub)`
+    - `var(--subLight)`
+    - `var(--text)`
+    - `var(--textInvert)`
