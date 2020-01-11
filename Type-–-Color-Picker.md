@@ -1,48 +1,29 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-color.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-color.jpg)
 
 ```php
-'fontColor' => [
-  'label' => __( 'Font Color' ),
-  'desc' => '__( 'Body text color' )',
+'buttonTextColor' => [
+  'label' => __( 'Button Text Color' ),
   'type'  => 'ct-color-picker',
-  'skipEditPalette' => true,
-  'design' => 'inline',
-  'setting' => [ 'transport' => 'postMessage' ], // prevent auto reload
-  'value' => [
-    'default' => [ 'color' => 'var(--c4)' ],  // palette no.4
-    'hover' => [ 'color' => 'var(--c1)' ],    // palette no.1
-  ],
   'pickers' => [
-    [
-      'title' => 'Initial',
-      'id' => 'default',
-    ],
-    [
-      'title' => 'Hover',
-      'id' => 'hover',
-    ],
+    'default' => __( 'Initial' ),
+    'hover' => __( 'Hover' ),
   ],
 ],
 ```
 
-## Conditional Color
-
-You can set some of the colors to only appear during certain condition:
+## Value Format
 
 ```php
-'pickers' => [
-  [
-    'title' => __( 'Initial' ),
-    'id' => 'default',
-  ],
-  [
-    'title' => __( 'Hover' ),
-    'id' => 'hover',
-  ],
-  [
-    'title' => __( 'Text Alt' ),
-    'id' => 'text',
-    'condition' => [ 'content_link_type' => 'type-4|type-5' ]
-  ],
+'buttonTextColor' => [
+  'default' => [ 'color' => 'var(--main)' ],
+  'hover' => [ 'color' => 'var(--mainDark)' ],
 ],
 ```
+
+The key "default" and "hover" must be the same as defined in `pickers`.
+
+## Edit Color Palette
+
+You can change the color selection at the top of popup by going to "Core Settings" section.
+
+[Read More](Built-in-Settings)
