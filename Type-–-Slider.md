@@ -1,4 +1,4 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-slider.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-slider.jpg)
 
 ```php
 'h1Size' => [
