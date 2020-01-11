@@ -75,6 +75,8 @@ The `css_selector` argument can also be applied to any option to override the on
 
 Now the selector for `--formFontSize` is at `input`. But the other options still stay at `form`.
 
+**TIP**: If you add `css_selector` to Tab or Panel, all the child options will be applied to that selector.
+
 ## Multiple CSS Values
 
 Options like Color Picker can have multiple values in one setting. In that case, the `css` argument has to be multiple too:
