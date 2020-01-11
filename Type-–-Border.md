@@ -4,7 +4,6 @@
 'formBorder' => [
   'label' => __( 'Border' ),
   'type' => 'ct-border',
-  'css' => '--formBorder'
 ],
 ```
 
