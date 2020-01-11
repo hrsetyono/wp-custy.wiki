@@ -1,27 +1,20 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-panel.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-panel.jpg)
 
 ```php
 'my_panel' => [
   'label' => __( 'My Panel' ),
   'type' => 'ct-panel',
-  'setting' => [ 'transport' => 'postMessage' ], // prevent auto reload
   'inner-options' => [
-    'option1' => [
-      // ...
-    ],
-    'option2' => [
-      // ...
-    ],
-    'option3' => [
-      // ...
-    ],
+    'option1' => [ ... ],
+    'option2' => [ ... ],
+    'option3' => [ ... ],
   ]
 ]
 ```
 
 ## Add On/Off Toggle
 
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-panel-switch.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-panel-switch.jpg)
 
 Inner Options only appear when the toggle is on
 
@@ -29,11 +22,19 @@ Inner Options only appear when the toggle is on
 'my_panel' => [
   'label' => __( 'My Panel' ),
   'type' => 'ct-panel',
-  'switch' => true,  // add toggle
-  'value' => 'no',   // default value. Either "yes" or "no"
-  'setting' => [ 'transport' => 'postMessage' ],
+  'switch' => true,
   'inner-options' => [
-    // ...
+    'option1' => [ ... ],
+    'option2' => [ ... ],
+    'option3' => [ ... ],
   ]
 ]
 ```
+
+## Value Format
+
+```php
+'my_panel' => 'no'
+```
+
+Either 'yes' or 'no'
