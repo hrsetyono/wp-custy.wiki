@@ -1,6 +1,6 @@
 Use this filter during `after_setup_theme`:
 
-```
+```php
 add_filter( 'h_customizer_options', function( $sections ) {
 return wp_parse_args( [
   
