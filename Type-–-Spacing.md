@@ -1,9 +1,10 @@
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-spacing.jpg)
+
 ```php
 'buttonPadding' => [
   'label' => __( 'Padding' ),
   'type' => 'ct-spacing',
   'responsive' => true,
-  'css' => '--buttonPadding'
 ],
 ```
 
