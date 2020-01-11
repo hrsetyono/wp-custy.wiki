@@ -1,4 +1,4 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-checkboxes.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-checkboxes.jpg)
 
 ```php
 'font_subset' => [
@@ -6,26 +6,26 @@
   'type' => 'ct-checkboxes',
   'attr' => [ 'data-columns' => 'no-gap' ],
   'allow_empty' => true,
-  'choices' => blocksy_ordered_keys( [
+  'choices' => [
     'latin-ext' => __( 'Latin Ext' ),
     'vietnamese' => __( 'Vietnamese' ),
     'cyrillic' => __( 'Cyrillic' ),
     'cyrillic-ext' => __( 'Cyrillic Extended' ),
     'greek' => __( 'Greek' ),
     'greek-ext' => __( 'Greek Extended' ),
-  ] ),
-  'value' => [
-    'latin-ext' => true,
-    'vietnamese' => false,
-    'cyrillic' => false,
-    'cyrillic-ext' => false,
-    'greek' => false,
-    'greek-ext' => false,
   ],
-  'setting' => [ 'transport' => 'postMessage' ],
 ]
 ```
 
-**READ MORE:**
+## Value Format
 
-- About `choices` parameter - [Click here](Parameter-–-Choices)
+```php
+'font_subset' => [
+  'latin-ext' => true,
+  'vietnamese' => false,
+  'cyrillic' => false,
+  'cyrillic-ext' => false,
+  'greek' => false,
+  'greek-ext' => false,
+],
+```
