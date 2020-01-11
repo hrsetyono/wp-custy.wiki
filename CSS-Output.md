@@ -55,7 +55,7 @@ form {
 
 It will also add a description below the Section's title showing what the selector is:
 
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/css-description.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/css-selector-notice.jpg)
 
 ## Override Selector Individually
 
