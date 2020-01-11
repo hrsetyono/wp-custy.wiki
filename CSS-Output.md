@@ -59,7 +59,7 @@ It will also add a description below the Section's title showing what the select
 
 ## Override Selector Individually
 
-The `css_selector` argument can also be applied to any option to override the one from parent section:
+The `css_selector` argument can be applied to any option to override the one from parent:
 
 ```php
 'formFontSize' => [
@@ -73,7 +73,13 @@ The `css_selector` argument can also be applied to any option to override the on
 ]
 ```
 
-Now the selector for `--formFontSize` is at `input`. But the other options still stay at `form`.
+Result:
+
+```css
+input {
+  --formFontSize: 18px;
+}
+```
 
 **TIP**: You can add `css_selector` to Tab, Panel, or Condition. All the child options will follow too.
 
