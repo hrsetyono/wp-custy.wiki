@@ -1,8 +1,8 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-tab.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-tab.jpg)
 
 ```php
 blocksy_rand_md5() => [
-  'title' => __( 'Tab 1', 'blocksy' ),
+  'title' => __( 'Tab 1' ),
   'type' => 'tab',
   'options' => [
     'option1' => [],
@@ -12,7 +12,7 @@ blocksy_rand_md5() => [
 ],
 
 blocksy_rand_md5() => [
-  'title' => __( 'Tab 2', 'blocksy' ),
+  'title' => __( 'Tab 2' ),
   'type' => 'tab',
   'options' => [
     'option1' => [],
