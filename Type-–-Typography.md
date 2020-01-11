@@ -1,39 +1,41 @@
-![](https://raw.github.com/hrsetyono/cdn/master/edje-blocksy/type-typography.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-typography.jpg)
 
 ```php
 'rootTypography' => [
-  'type' => 'ct-typography',
   'label' => __( 'Root Typography' ),
+  'type' => 'ct-typography',
   'isDefault' => true,
-  'value' => blocksy_typography_default_values([
-    'family' => 'Default',
-    'variation' => 'n4',
-    'size' => '16px',
-    'line-height' => '1.65',
-    'letter-spacing' => '0',
-    'text-transform' => 'none',
-    'text-decoration' => 'none',
-  ]),
-  'setting' => [ 'transport' => 'postMessage' ],
 ],
 ```
 
-### `blocksy_typography_default_values( $values )`
+## Value Format
 
-- It completes any missing default values so the code doesn't crash.
+```php
+'rootTypography' => blocksy_typography_default_values([
+  'family' => 'Default',
+  'variation' => 'n4',
+  'size' => '16px',
+  'line-height' => '1.65',
+  'letter-spacing' => '0',
+  'text-transform' => 'none',
+  'text-decoration' => 'none',
+]),
+```
 
-### Variation
+That function is used to complete the missing arguments. If any.
+
+### `variation`
 
 - `n` = normal
 - `i` = italic
 - The number is font-weight (`4` = 400 normal, `7` = 700 bold)
 
-### Text Transform
+### `text-transform`
 
 - `uppercase`
 - `capitalize`
 
-### Text Decoration
+### `text-decoration`
 
 - `underline`
 - `line-through`
