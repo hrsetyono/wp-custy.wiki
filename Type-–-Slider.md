@@ -27,8 +27,6 @@ Available units:
 
 **SINGLE VALUE**
 
-If responsive, tablet and mobile will use the same value
-
 ```
 'h1Size' => '48px',
 ```
@@ -42,3 +40,5 @@ If responsive, tablet and mobile will use the same value
   'mobile' => '32px',
 ],
 ```
+
+If `responsive` is true, but only given single value, the tablet and mobile will use the same value.
