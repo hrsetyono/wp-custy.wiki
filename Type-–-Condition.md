@@ -13,7 +13,7 @@ blocksy_rand_md5() => [
 
 ## `condition`
 
-Accepts an array of option_id and it's expected value
+Accepts an array of option_id and it's expected value.
 
 **RESPONSIVE CONDITION**
 
