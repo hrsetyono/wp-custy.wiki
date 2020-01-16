@@ -13,9 +13,9 @@
 ```php
 'buttonPadding' => [
   'top' => '5px',
-  'left' => '10px',
-  'bottom' => '5px',
   'right' => '10px',
+  'bottom' => '5px',
+  'left' => '10px',
 ],
 ```
 
