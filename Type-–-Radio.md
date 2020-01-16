@@ -14,7 +14,7 @@
 
 ## Value Format
 
-```
+```php
 'header_button_size' => 'medium'
 ```
 
