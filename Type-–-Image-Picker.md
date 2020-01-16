@@ -18,15 +18,15 @@
 ],
 ```
 
-### `src`
+`src`
 
-Accepts raw SVG code or a JPG/PNG Image URL.
+- Accepts raw SVG code or a JPG/PNG Image URL.
 
-### `'attr' => [ 'data-type' => 'background' ]`
+`'attr' => [ 'data-type' => 'background' ]`
 
-Make the active selection has blue background. Any SVG inside will become white.
+- Make the active selection has blue background. Any SVG inside will become white.
 
-Without this param, the active selection only has black border.
+- Without this param, the active selection only has black border.
 
 ## Value Format
 
