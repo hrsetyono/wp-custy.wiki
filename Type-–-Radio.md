@@ -17,3 +17,14 @@
 ```
 'header_button_size' => 'medium'
 ```
+
+## Alignment Radio
+
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-radio-alignment.jpg)
+
+```
+'top_button_alignment' => [
+  'label' => __( 'Alignment' ),
+  'type' => 'ct-radio/alignment',
+],
+```
