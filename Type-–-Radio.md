@@ -28,3 +28,9 @@
   'type' => 'ct-radio/alignment',
 ],
 ```
+
+Values:
+
+- `left`
+- `center`
+- `right`
