@@ -1,6 +1,6 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-radio.jpg)
 
-```
+```php
 'header_button_size' => [
   'label' => __( 'Size' ),
   'type' => 'ct-radio',
@@ -22,7 +22,7 @@
 
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-radio-alignment.jpg)
 
-```
+```php
 'top_button_alignment' => [
   'label' => __( 'Alignment' ),
   'type' => 'ct-radio/alignment',
