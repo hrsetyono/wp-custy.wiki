@@ -18,6 +18,32 @@
 'header_button_size' => 'medium'
 ```
 
+### `allow_empty`
+
+If true, allow you to untick the choice.
+
+### `responsive`
+
+Set different choices based on screen size
+
+```php
+'responsive' => true,
+'choices' => [ ... ],
+'tabletChoices' => [ ... ],
+'mobileChoices' => [ ... ],
+```
+
+If you want to disable specific screen size:
+
+```php
+'responsive' => [
+  'desktop' => true,
+  'tablet' => true,
+  'mobile' => false,
+],
+'disabledDeviceMessage' => __( 'This element is hidden on mobile' ),
+```
+
 ## Alignment Radio
 
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-radio-alignment.jpg)
