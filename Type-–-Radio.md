@@ -12,12 +12,6 @@
 ],
 ```
 
-## Value Format
-
-```php
-'header_button_size' => 'medium'
-```
-
 ### `allow_empty`
 
 If true, allow you to untick the choice.
@@ -42,6 +36,22 @@ If you want to disable specific screen size:
   'mobile' => false,
 ],
 'disabledDeviceMessage' => __( 'This element is hidden on mobile' ),
+```
+
+## Value Format
+
+```php
+'header_button_size' => 'medium'
+```
+
+If responsive:
+
+```php
+'header_button_size' => [
+  'desktop' => 'medium',
+  'tablet' => 'small',
+  'mobile' => 'small',
+]
 ```
 
 ## Alignment Radio
