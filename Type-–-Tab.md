@@ -1,7 +1,7 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-tab.jpg)
 
 ```php
-blocksy_rand_md5() => [
+custy_rand_id() => [
   'title' => __( 'Tab 1' ),
   'type' => 'tab',
   'options' => [
@@ -11,7 +11,7 @@ blocksy_rand_md5() => [
   ],
 ],
 
-blocksy_rand_md5() => [
+custy_rand_id() => [
   'title' => __( 'Tab 2' ),
   'type' => 'tab',
   'options' => [
