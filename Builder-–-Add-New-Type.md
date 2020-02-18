@@ -8,7 +8,7 @@ To add a new entry in that dropdown, you need to change the default value of `he
 add_filter( 'custy_default_values', function( $defaults ) {
 
   $defaults['header_placements']['sections'][] = [
-    'id' => 'type-2',
+    'id' => 'sub',
     'label' => 'Sub Header',
     'mode' => 'placements',
     'items' => [
@@ -82,8 +82,8 @@ add_filter( 'custy_default_values', function( $defaults ) {
 add_filter( 'custy_default_values', function( $defaults ) {
 
   $defaults['header_placements']['sections'][] = [
-    'id' => 'type-2',
-    'lable' => 'Secondary',
+    'id' => 'secondary',
+    'label' => __( 'Secondary' ),
     'mode' => 'columns',
     'settings' => [],
     'items' => [
