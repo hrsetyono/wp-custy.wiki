@@ -1,9 +1,7 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-tab.jpg)
 
 ```php
-custy_rand_id() => [
-  'title' => __( 'Tab 1' ),
-  'type' => 'tab',
+custy_rand_id() => [ 'tab' => __( 'Tab 1' ),
   'options' => [
     'option1' => [],
     'option2' => [],
@@ -11,9 +9,7 @@ custy_rand_id() => [
   ],
 ],
 
-custy_rand_id() => [
-  'title' => __( 'Tab 2' ),
-  'type' => 'tab',
+custy_rand_id() => [ 'tab' => __( 'Tab 2' ),
   'options' => [
     'option1' => [],
     'option2' => [],
