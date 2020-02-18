@@ -1,7 +1,7 @@
 ## 1. Divider
 
 ```php
-blocksy_rand_md5() => [
+custy_rand_id() => [
   'type' => 'ct-divider',
 ],
 ```
@@ -9,7 +9,7 @@ blocksy_rand_md5() => [
 ## 2. Title
 
 ```php
-blocksy_rand_md5() => [
+custy_rand_id() => [
   'type' => 'ct-title',
   'label' => __( 'Global Colors' ),
 ],
