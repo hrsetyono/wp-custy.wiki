@@ -1,7 +1,7 @@
 Wrap other options to only appear when the condition is fulfilled
 
 ```php
-blocksy_rand_md5() => [
+custy_rand_id() => [
   'type' => 'ct-condition',
   'condition' => [ 'sidebar_type' => 'type-2 | type-4' ],
   'options' => [
