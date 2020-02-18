@@ -11,7 +11,7 @@ Each of these functions can only be run ONCE per page to avoid clashing CSS.
 
 - `$header_id` / `$footer_id` (string)  
 
-    By default there is only 1 Header / Footer with the ID of `main`. You can add more by following [this guide](Builder-–-Add-New-Type).
+    By default there is only 1 Header / Footer with the ID of `main`. You can add more by following [this guide](Builder-–-Add-New-Section).
 
 ## Rendering with Timber
 
@@ -24,7 +24,7 @@ $context['footer'] = CustyBuilder::get_footer( 'main' );
 
 **2) Loop the data:**
 
-The data format [can be seen here](Builder-–-Add-New-Type). 
+The data format [can be seen here](Builder). 
 
 ```twig
 <header class="site-header" data-visible="desktop">
