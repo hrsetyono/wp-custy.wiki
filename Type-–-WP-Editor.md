@@ -13,3 +13,9 @@
   ],
 ],
 ```
+
+## Value Format
+
+```
+'copyright_text' => __( 'Copyright &copy; [current-year] - [site-title]' )
+```
