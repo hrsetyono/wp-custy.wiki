@@ -23,7 +23,7 @@
 ```
 
 - The key "default" and "hover" must be the same as defined in `pickers`.
-- `var(--main)` is the value from color palette. From left-to-right in order are:
+- `var(--main)` is the value from color palette. See the image above, from left-to-right in order are:
     - `var(--main)`
     - `var(--mainDark)`
     - `var(--mainLight)`
@@ -31,3 +31,24 @@
     - `var(--subLight)`
     - `var(--text)`
     - `var(--textInvert)`
+- To change the color palette, go to General secion.
+
+## Responsive
+
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-color-picker-responsive.jpg)
+
+```php
+'buttonBackground' => [
+  'label' => __( 'Background' ),
+  'type'  => 'ct-color-picker',
+  'pickers' => [
+    'default' => __( 'Default' ),
+    'hover' => __( 'Hover' ),
+  ],
+  
+  'responsive' => [ 'desktop' => true, 'tablet' => false, 'mobile' => true ],
+  'design' => 'block',
+],
+```
+
+**NOTE**: If you want to enable all 3 sizes, simply say `responsive => true`
