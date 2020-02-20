@@ -96,8 +96,8 @@ Options like Color Picker can have multiple values in one setting. In that case,
     'focus' => __( 'Focus' ),
   ],
   'css' => [
-    '--formFontColor': 'default.color',
-    '--formFontColorFocus': 'focus.color'
+    '--formFontColor' => 'default.color',
+    '--formFontColorFocus' => 'focus.color'
   ]
 ],
 ```
