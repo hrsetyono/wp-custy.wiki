@@ -52,3 +52,21 @@
 ```
 
 **NOTE**: If you want to enable all 3 sizes, simply say `responsive => true`
+
+## Condition
+
+You can set some of the colors to only appear on a certain conditions.
+
+```php
+'buttonBackground' => [
+  'label' => __( 'Background' ),
+  'type'  => 'ct-color-picker',
+  'pickers' => [
+    'default' => [
+      'title' => __( 'Default' ),
+      'condition' => [ 'button_style' => 'solid' ]
+    ],
+    'hover' => __( 'Hover' ),
+  ],
+],
+```
