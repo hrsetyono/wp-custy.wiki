@@ -4,7 +4,7 @@
 'custom_logo' => [
   'label' => false,
   'type' => 'ct-image-uploader',
-  'inline_value' => true,
+  'inline_value' => false,
   'attr' => [ 'data-height' => 'small' ],
 ],
 ```
