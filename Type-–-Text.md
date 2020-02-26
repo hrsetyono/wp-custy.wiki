@@ -1,15 +1,15 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-text.jpg)
 
 ```
-'header_button_text' => [
+'button_text' => [
   'label' => __( 'Label' ),
   'type' => 'text',
+  'design' => 'inline'
 ],
 
-'header_button_link' => [
+'button_link' => [
   'label' => __( 'URL' ),
-  'type' => 'text',
-  'design' => 'block'
+  'type' => 'text'
 ],
 ```
 
