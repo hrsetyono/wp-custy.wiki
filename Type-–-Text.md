@@ -1,6 +1,6 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-text.jpg)
 
-```
+```php
 'button_text' => [
   'label' => __( 'Label' ),
   'type' => 'text',
