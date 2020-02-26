@@ -9,7 +9,7 @@
 ],
 ```
 
-**IMPORTANT**
+**NOTES**
 
 - This returns a number without unit.
 - If you need number with a unit, use [Slider](Type-–-Slider) instead.
@@ -17,5 +17,5 @@
 ## Value Format
 
 ```php
-cards_per_row => 3
+'cards_per_row' => 3
 ```
