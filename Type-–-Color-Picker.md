@@ -30,6 +30,7 @@
     - `var(--sub)`
     - `var(--subLight)`
     - `var(--text)`
+    - `var(--textDim)`
     - `var(--textInvert)`
 - To change the color palette, go to General secion.
 
