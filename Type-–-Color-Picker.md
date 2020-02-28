@@ -33,26 +33,6 @@
     - `var(--textInvert)`
 - To change the color palette, go to General secion.
 
-## Responsive
-
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/type-color-picker-responsive.jpg)
-
-```php
-'buttonBackground' => [
-  'label' => __( 'Background' ),
-  'type'  => 'ct-color-picker',
-  'pickers' => [
-    'default' => __( 'Default' ),
-    'hover' => __( 'Hover' ),
-  ],
-  
-  'responsive' => [ 'desktop' => true, 'tablet' => false, 'mobile' => true ],
-  'design' => 'block',
-],
-```
-
-**NOTE**: If you want to enable all 3 sizes, simply say `responsive => true`
-
 ## Condition
 
 You can set some of the colors to only appear on a certain conditions.
