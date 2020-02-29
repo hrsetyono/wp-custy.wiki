@@ -5,7 +5,6 @@
   'label' => __( 'Copyright text' ),
   'type' => 'wp-editor',
   'disableRevertButton' => true,
-  
   'quicktags' => false,
   'mediaButtons' => false,
   'tinymce' => [
@@ -14,6 +13,12 @@
   ],
 ],
 ```
+
+**ARGUMENTS**
+
+- `disableRevertButton` - Disabling the "revert to default" button. You can have this arg in any option, but it makes the most sense in `wp-editor`.
+- `quickTags` - Tab between Visual and Text. If you want to add this, remove this arg. Setting it to `true` will still disable it.
+- `mediaButtons` - Add Image button. If you want to enable this, remove this arg. Settil it to `true` will still disable it.
 
 **AVAILABLE TOOLBAR**
 
