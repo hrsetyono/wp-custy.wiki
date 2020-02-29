@@ -8,6 +8,10 @@
     'default' => __( 'Initial' ),
     'hover' => __( 'Hover' ),
   ],
+  'css' => [
+    '--buttonColor' => 'default',
+    '--buttonColorHover' => 'hover'
+  ]
 ],
 ```
 
