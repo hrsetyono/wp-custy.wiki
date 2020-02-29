@@ -8,7 +8,8 @@
   'units' => [
     'px' => [ 'min' => 14, 'max' => 72 ],
     'rem' => [ 'min' => 1, 'max' => 10 ],
-  ]
+  ],
+  'css' => '--h1Size'
 ]
 ```
 ## `units` (Required)
