@@ -5,7 +5,7 @@
   'label' => __( 'Button Text Color' ),
   'type'  => 'ct-color-picker',
   'pickers' => [
-    'default' => __( 'Initial' ),
+    'default' => __( 'Default' ),
     'hover' => __( 'Hover' ),
   ],
   'css' => [
