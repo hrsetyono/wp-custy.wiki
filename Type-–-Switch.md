@@ -12,5 +12,5 @@ Add an ON / OFF toggle.
 Either `yes` or `no`.
 
 ```php
-'show_text' => 'yes' 
+'open_in_new_tab' => 'yes' 
 ```
