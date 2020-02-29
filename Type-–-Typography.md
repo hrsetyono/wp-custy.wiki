@@ -5,8 +5,24 @@
   'label' => __( 'Root Typography' ),
   'type' => 'ct-typography',
   'isDefault' => true,
+  'css' => '--root$'
 ],
 ```
+
+**CSS**
+
+You define only the prefix. The `$` symbol will be replaced by several properties.
+
+For example if the CSS value is `--root$`, it will output these:
+
+- `--rootFontSize`
+- `--rootFontFamily`
+- `--rootFontStyle`
+- `--rootFontWeight`
+- `--rootLineHeight`
+- `--rootLetterSpacing`
+- `--rootTextDecoration`
+- `--rootTextTransform`
 
 ## Value Format
 
