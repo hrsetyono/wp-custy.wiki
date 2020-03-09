@@ -12,7 +12,7 @@
 
 You define only the prefix. The $ symbol will be replaced by several properties.
 
-For example, if the CSS value is --site$, it will output these:
+For example, if the CSS value is `--site$`, it will output these:
 
 - `--siteBackground` - contains all the background values like image, repeat, position
 - `--siteBackgroundColor`
