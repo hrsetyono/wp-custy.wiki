@@ -1,3 +1,29 @@
+Use this filter during or before `after_setup_theme` action to override the values:
+
+```php
+add_filter( 'custy_default_values', function( $defaults ) {
+
+  $defaults['colorPalette'] = [
+    'color1' => [ 'color' => '#1976d2' ],
+    'color2' => [ 'color' => '#0d47a1' ],
+    'color3' => [ 'color' => '#bbdefb' ],
+    'color4' => [ 'color' => '#4caf50' ],
+    'color5' => [ 'color' => '#c8e6c9' ],
+  ];
+
+  return $defaults;
+});
+```
+
+**TABLE OF CONTENT**
+
+- [General](#general)
+- [Text](#text)
+- [Header](#header)
+- [Footer](#footer)
+
+To modify the default values of Builder items, click [here for Header](Default-Value-–-Header) and [here for Footer]((Default-Value-–-Footer))
+
 ## General
 
 ```php
