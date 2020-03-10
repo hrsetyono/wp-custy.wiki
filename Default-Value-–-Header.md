@@ -13,7 +13,7 @@ add_filter( 'custy_default_values', function( $defaults ) {
 });
 ```
 
-**TABLE OF INDEX**
+**TABLE OF CONTENT**
 
 - [Rows](#rows)
 - [Menu](#menu)
@@ -24,7 +24,7 @@ add_filter( 'custy_default_values', function( $defaults ) {
 - [Social Links](#social-links)
 - [Mobile Menu & Trigger](#mobile-menu--trigger)
 
-To modify the default placements, [read here](Default-Value#header).
+To modify the default placements, [read here](Default-Value#header-placements).
 
 ## Rows
 
