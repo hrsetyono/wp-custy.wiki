@@ -19,10 +19,8 @@ add_filter( 'custy_default_values', function( $defaults ) {
 
 - [General](#general)
 - [Text](#text)
-- [Header](#header)
-- [Footer](#footer)
-
-To modify the default values of Builder items, click [here for Header](Default-Value-–-Header) and [here for Footer]((Default-Value-–-Footer))
+- [Header Placements](#header-placements)
+- [Footer Placements](#footer-placements)
 
 ## General
 
@@ -175,4 +173,107 @@ To modify the default values of Builder items, click [here for Header](Default-V
   'tablet' => '18px',
   'mobile' => '16px',
 ],
+```
+
+## Header Placements
+
+To modify the default values of Header items, [click here](Default-Value-–-Header).
+
+```php
+'header_placements' => [
+  'current_section' => 'main',
+  'sections' => [
+    [
+      'id' => 'main',
+      'label' => 'Main Header',
+      'mode' => 'placements',
+      'items' => [
+        [ 'id' => 'menu', 'values' => $defaults['header']['menu'] ],
+        [ 'id' => 'logo', 'values' => $defaults['header']['logo'] ],
+        [ 'id' => 'social', 'values' => $defaults['header']['social'] ],
+        [ 'id' => 'mobile-menu', 'values' => $defaults['header']['mobile-menu'] ],
+        [ 'id' => 'trigger', 'values' => $defaults['header']['trigger'] ],
+
+        [ 'id' => 'top-row', 'values' => $defaults['header']['top-row'] ],
+        [ 'id' => 'middle-row', 'values' => $defaults['header']['middle-row'] ],
+        [ 'id' => 'bottom-row', 'values' => $defaults['header']['bottom-row'] ],
+        [ 'id' => 'offcanvas', 'values' => $defaults['header']['offcanvas'] ],
+      ],
+      'desktop' => [
+        [ 'id' => 'top-row', 'placements' => [
+          [ 'id' => 'start', 'items' => ['search'] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [ 'social' ] ],
+        ] ],
+        [ 'id' => 'middle-row', 'placements' => [
+          [ 'id' => 'start', 'items' => [ 'logo' ] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [ 'menu' ] ],
+        ] ],
+        [ 'id' => 'bottom-row', 'placements' => [
+          [ 'id' => 'start', 'items' => [] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [] ],
+        ] ],
+      ],
+      'mobile' => [
+        [ 'id' => 'top-row', 'placements' => [
+          [ 'id' => 'start', 'items' => [] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [ 'social' ] ]
+        ] ],
+        [ 'id' => 'middle-row', 'placements' => [
+          [ 'id' => 'start', 'items' => [ 'logo' ] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [ 'trigger' ] ]
+        ] ],
+        [ 'id' => 'bottom-row', 'placements' => [
+          [ 'id' => 'start', 'items' => [] ],
+          [ 'id' => 'middle', 'items' => [] ],
+          [ 'id' => 'end', 'items' => [] ]
+        ] ],
+        [ 'id' => 'offcanvas', 'placements' => [
+          [ 'id' => 'start', 'items' => [ 'mobile-menu', 'button' ] ],
+        ] ],
+      ],
+    ],
+  ], // sections
+]
+```
+
+## Footer Placements
+
+To modify the default values of Footer items, [click here](Default-Value-–-Footer)
+
+```php
+'footer_placements' => [
+  'current_section' => 'main',
+  'sections' => [ [
+    'id' => 'main',
+    'label' => __( 'Main Footer' ),
+    'mode' => 'columns',
+    'settings' => [],
+    'items' => [
+      [ 'id' => 'menu', 'values' => $defaults['footer']['menu'] ],
+      [ 'id' => 'social', 'values' => $defaults['footer']['social'] ],
+      [ 'id' => 'copyright', 'values' => $defaults['footer']['copyright'] ],
+      
+      [ 'id' => 'top-row', 'values' => $defaults['footer']['top-row'] ],
+      [ 'id' => 'middle-row', 'values' => $defaults['footer']['middle-row'] ],
+      [ 'id' => 'bottom-row', 'values' => $defaults['footer']['bottom-row'] ],
+    ],
+    'rows' => [
+      [ 'id' => 'top-row', 'columns' => [
+        [ 'social' ]
+      ] ],
+      [ 'id' => 'middle-row', 'columns' => [
+        [ 'widget-area-1' ],
+        [ 'menu' ],
+      ] ],
+      [ 'id' => 'bottom-row', 'columns' => [
+        [ 'copyright' ]
+      ] ],
+    ],
+  ] ],
+]
 ```
