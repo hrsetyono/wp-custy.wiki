@@ -24,6 +24,8 @@ add_filter( 'custy_default_values', function( $defaults ) {
 - [Social Links](#social-links)
 - [Mobile Menu & Trigger](#mobile-menu--trigger)
 
+To modify the default placements, [read here](Default-Value#header).
+
 ## Rows
 
 ```php
