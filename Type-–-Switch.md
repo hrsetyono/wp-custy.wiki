@@ -13,7 +13,7 @@ Usually used in conjunction with [Conditional Options](Type-–-Condition).
 
 ```php
 custy_rand_id() => [
-  'open_in_new_tab' => 'yes',
+  'condition' => [ 'open_in_new_tab' => 'yes' ],
   'options' => [
     'option1' => [ ... ],
     'option2' => [ ... ],
