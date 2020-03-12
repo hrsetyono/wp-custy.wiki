@@ -1,6 +1,8 @@
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/header-new.jpg)
 
-Each will be independent and keep their own settings. Use this function to get the value of specific Header or Footer:
+Each will be independent and keep their own settings.
+
+Use this function to get the value of specific Header or Footer:
 
 ```php
 $header = CustyBuilder::get_header( 'main' );
