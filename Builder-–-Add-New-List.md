@@ -2,7 +2,9 @@
 
 Each will be independent and keep their own settings.
 
-Learn more about [rendering Header or Footer](Builder-–-Rendering)
+**NOTE**
+
+- [How to render Header or Footer](Builder-–-Rendering)
 
 ## Add New Header
 
