@@ -2,7 +2,7 @@
 add_filter( 'custy_sections', function( $sections ) {} );
 ```
 
-**EXAMPLE**
+## Example
 
 We want to add a new section where we can toggle on and off various features:
 
