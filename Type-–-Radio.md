@@ -65,6 +65,8 @@ If responsive:
 ],
 ```
 
+If you only need left & right, use the type `ct-radio/alignment-no-center`
+
 Values:
 
 - `left`
