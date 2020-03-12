@@ -7,7 +7,7 @@ add_filter( 'custy_default_values', function( $defaults ) {
 
   $defaults['header']['top-row'] = wp_parse_args( [
     'row_padding' => 'small',
-  ], $defaults['header]['top-row'] );
+  ], $defaults['header']['top-row'] );
 
   return $defaults;
 });
