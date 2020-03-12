@@ -56,3 +56,11 @@ add_filter( 'custy_default_values', function( $defaults ) {
 Done!, Check out the Customizer and you will see a new section called "Features"
 
 ![](https://raw.github.com/hrsetyono/cdn/master/blocksy/custom-section.jpg)
+
+## Frontend Implementation
+
+```php
+if( Custy::get_mod('has_back_to_top') == 'yes' ) {
+  // output the back to top
+}
+```
