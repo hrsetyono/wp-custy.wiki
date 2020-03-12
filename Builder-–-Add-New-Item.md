@@ -6,7 +6,7 @@ add_filter( 'custy_header_items', function( $items ) {} );
 
 **EXAMPLE**
 
-Let's make a Free Text item that contains... any text.
+Let's make a FREE TEXT item that contains... any text.
 
 First, **append the item** and its options into the `$items` array:
 
