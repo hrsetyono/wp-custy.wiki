@@ -2,14 +2,7 @@
 
 Each will be independent and keep their own settings.
 
-Use this function to get the value of specific Header or Footer:
-
-```php
-$header = CustyBuilder::get_header( 'main' );
-$footer = CustyBuilder::get_footer( 'main' );
-```
-
-**NOTE**: You can only call that function once per page to avoid CSS Vars clashing.
+Learn more about [rendering Header or Footer](Builder-–-Rendering)
 
 ## Add New Header
 
