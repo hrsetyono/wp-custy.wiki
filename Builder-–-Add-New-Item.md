@@ -67,4 +67,12 @@ add_filter( 'custy_default_values', function( $defaults ) {
 
 Done! Now you have a new item in your Header Builder
 
-![](https://raw.github.com/hrsetyono/cdn/master/blocksy/header-new-items.jpg)
+![](https://raw.github.com/hrsetyono/cdn/master/blocksy/header-new-item.jpg)
+
+## Add New Footer Item
+
+Same process but with different filter:
+
+```php
+add_filter( 'custy_footer_items', function( $items ) {} );
+```
