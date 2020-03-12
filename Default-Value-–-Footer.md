@@ -11,7 +11,7 @@ add_filter( 'custy_default_values', function( $defaults ) {
       'desktop' => '2fr 1fr',
       'tablet' => 'stacked',
     ],
-  ], $defaults['footer]['top-row'] );
+  ], $defaults['footer']['top-row'] );
 
   return $defaults;
 });
