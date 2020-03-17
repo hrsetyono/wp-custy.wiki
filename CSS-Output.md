@@ -28,19 +28,18 @@ It will also add a toggle below the setting that reveals the CSS var name:
 Add `css_selector` argument to **parent section**:
 
 ```php
-add_filter( 'h_customizer_options', function( $sections ) {
-return wp_parse_args( [ 'form' => [
+add_filter( 'custy_sections', function( $sections ) {
+  return wp_parse_args( [ 'form' => [
+    'title' => __( 'Form' ),
+    'container' => [ 'priority' => 10 ],
+    'css_selector' => 'form',
 
-  'title' => __( 'Form' ),
-  'container' => [ 'priority' => 10 ],
-  'css_selector' => 'form',
+    'options' => [
+      'formFontColor' => [ ... ],
+      'formFontSize' => [ ... ],
+    ]
 
-  'options' => [
-    'formFontColor' => [ ... ],
-    'formFontSize' => [ ... ],
-  ]
-
-] ], $sections );
+  ] ], $sections );
 } );
 ```
 
