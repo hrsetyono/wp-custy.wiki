@@ -4,7 +4,7 @@
 'font_subset' => [
   'label' => __( 'Google Fonts Subset' ),
   'type' => 'ct-checkboxes',
-  'attr' => [ 'data-columns' => 'no-gap' ],
+  'attr' => [ 'data-columns' => '2' ],
   'allow_empty' => true,
   'choices' => [
     'latin-ext' => __( 'Latin Ext' ),
