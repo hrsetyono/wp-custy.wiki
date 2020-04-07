@@ -4,7 +4,7 @@
 'buttonPadding' => [
   'label' => __( 'Padding' ),
   'type' => 'ct-spacing',
-  'responsive' => true,
+  'responsive' => false, // Responsive spacing is bugged and will be removed, don't use it
 ],
 ```
 
