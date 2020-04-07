@@ -15,7 +15,7 @@ add_filter( 'custy_header_items', function( $items ) {
 
   $items['free-text'] = [
     'title' => __( 'Free Text' ),
-    'css_selector' => '[data-id="free-text"]',
+    'css_selector' => '[data-header="free-text"]',
     'options' => [
 
       'content' => [
