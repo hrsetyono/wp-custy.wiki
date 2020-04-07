@@ -148,13 +148,13 @@ To modify the default placements, [read here](Default-Value#header-placements).
   'png_icon' => [],
   'svg_icon' => '',
 
-  'button_size' => 'small', // small | normal | large
-  'button_style' => 'outline', // solid | outline | transparent
+  'size' => 'small',    // small | normal | large
+  'style' => 'outline', // solid | outline | transparent
   'buttonBackground' => [
     'default' => [ 'color' => 'var(--main)' ],
     'hover' => [ 'color' => 'var(--mainDark)' ]
   ],
-  'buttonTextColor' => [
+  'buttonColor' => [
     'default' => [ 'color' => 'var(--textInvert)' ],
     'hover' => [ 'color' => 'var(--textInvert)' ],
   ],
