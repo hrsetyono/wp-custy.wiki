@@ -9,6 +9,11 @@
 ],
 ```
 
+`attr` - Custom attribute. Available ones:
+  
+- `data-height` - Change image preview's height. Either "small" or leave empty for normal height.
+
+
 ## Value Format
 
 If `inline_value` is true, it returns only Image ID:
