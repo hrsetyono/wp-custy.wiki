@@ -3,6 +3,7 @@
 ```php
 'anchorType' => [
   'label' => __( 'Anchor Type' ),
+  'placeholder' => __( 'Select Anchor Type' ),
   'type' => 'ct-select',
   'choices' => [
     'type-1' => __( 'Normal' ),
