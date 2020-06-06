@@ -4,7 +4,10 @@
 'button_text' => [
   'label' => __( 'Label' ),
   'type' => 'text',
-  'design' => 'inline'
+  'design' => 'inline',
+  'attr' => [
+    'placeholder' => 'Enter a text'
+  ] 
 ],
 
 'button_link' => [
